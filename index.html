@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>上架說清楚｜自己寫得完的電商文案模板包</title>
+  <meta name="description" content="把已有的商品資料，整理成可直接上架的繁體中文文案。提供一次買斷的模板包，以及可選的代寫方案。先送出訂購，轉帳資訊會私下提供；確認入帳後寄出下載連結與解壓密碼。">
+  <style>
+    :root {
+      --ink: #1c1713;
+      --muted: #6a5f54;
+      --paper: #f3eadc;
+      --card: #fbf6ee;
+      --line: #d7cbb8;
+      --accent: #8f2d14;
+      --accent-dark: #6c1f0d;
+      --good: #2c4a36;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font: 18px/1.7 "Iwanami Mincho","Source Han Serif TC","Noto Serif TC","Songti TC","PMingLiU",Georgia,serif;
+    }
+    body:before {
+      content: "";
+      position: fixed; inset: 0;
+      pointer-events: none;
+      background-image: radial-gradient(rgba(28,23,19,.03) 1px, transparent 1px);
+      background-size: 3px 3px;
+      opacity: .7;
+    }
+    a { color: var(--accent); }
+    header, main, footer { position: relative; }
+    .wrap { width: min(920px, calc(100% - 40px)); margin: 0 auto; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 20px 0 8px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+    .brand img { width: 44px; height: 44px; border-radius: 8px; background: #fff; object-fit: contain; }
+    .brand strong { font-weight: 600; letter-spacing: .08em; font-size: 1rem; }
+    .brand span { display: block; font-size: .75rem; color: var(--muted); letter-spacing: .12em; }
+    nav { display: flex; gap: 1.1rem; font-size: .92rem; }
+    nav a { color: var(--muted); text-decoration: none; }
+    nav a:hover { color: var(--ink); }
+    .hero { padding: 48px 0 24px; }
+    .kicker {
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      font-size: .72rem; letter-spacing: .18em; text-transform: uppercase;
+      color: var(--accent); margin: 0 0 12px;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.2; font-weight: 600; margin: 0 0 16px; letter-spacing: .02em; }
+    .lede { font-size: 1.15rem; color: var(--muted); max-width: 38em; margin: 0 0 28px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .btn {
+      display: inline-block; background: var(--accent); color: #fbf6ee;
+      text-decoration: none; padding: .7em 1.2em; border-radius: 999px;
+      font-family: "Helvetica Neue", Arial, sans-serif; font-size: .95rem; letter-spacing: .04em;
+    }
+    .btn.secondary { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+    .note { font-size: .85rem; color: var(--muted); margin: 14px 0 0; }
+    .banner {
+      margin: 12px 0 0; padding: 10px 14px; border: 1px dashed var(--accent);
+      background: #f6e6d8; font-size: .92rem;
+    }
+    section { padding: 36px 0; border-top: 1px solid var(--line); }
+    h2 { font-size: 1.6rem; margin: 0 0 16px; font-weight: 600; }
+    h3 { font-size: 1.1rem; margin: 0 0 8px; }
+    .grid { display: grid; gap: 16px; }
+    .grid.two { grid-template-columns: 1fr 1fr; }
+    .grid.three { grid-template-columns: 1fr 1fr 1fr; }
+    .card {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 16px; padding: 20px 20px 18px;
+    }
+    .card ol, .card ul { margin: 0; padding-left: 1.2em; }
+    .price { font-size: 2rem; font-weight: 600; margin: 8px 0; }
+    .price small { font-size: 1rem; font-weight: 400; color: var(--muted); }
+    .list-plain { list-style: none; padding: 0; margin: 0; }
+    .list-plain li { padding: .35em 0 .35em 1.3em; position: relative; }
+    .list-plain li:before { content: "—"; position: absolute; left: 0; color: var(--accent); }
+    table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+    th, td { text-align: left; padding: .65em .5em; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { font-weight: 600; }
+    .bank-table th { width: 5.5em; color: var(--muted); font-weight: 500; }
+    details { border-top: 1px solid var(--line); padding: .8em 0; }
+    details:last-child { border-bottom: 1px solid var(--line); }
+    summary { cursor: pointer; font-weight: 600; }
+    .muted { color: var(--muted); }
+    .ph {
+      display: inline;
+      background: #f6e6d8;
+      border-bottom: 1px dashed var(--accent);
+      padding: 0 .2em;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      font-size: .92em;
+    }
+    footer { padding: 28px 0 48px; font-size: .85rem; color: var(--muted); }
+    @media (max-width: 720px) {
+      .grid.two, .grid.three { grid-template-columns: 1fr; }
+      nav { display: none; }
+      header { padding-top: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#top">
+        <img src="logo.png" width="44" height="44" alt="上架說清楚標誌">
+        <div><strong>上架說清楚</strong><span>商品文案，寫清楚再上架</span></div>
+      </a>
+      <nav>
+        <a href="#pack">模板包</a>
+        <a href="#service">代寫</a>
+        <a href="#buy">購買</a>
+        <a href="#faq">常見問題</a>
+      </nav>
+    </header>
+
+    <div class="hero" id="top">
+      <p class="kicker">Digital template · Traditional Chinese</p>
+      <h1>把你已經知道的商品資訊，寫成買家一看就懂的上架文案。</h1>
+      <p class="lede">這是一份一次買斷的繁體中文模板包，給蝦皮、momo 或官網賣家自己套用。不必把商店帳密交給別人，也不保證會比較好賣——它只幫你把該寫的寫完整、把不該編造的留下空白。</p>
+      <div class="cta-row">
+        <a class="btn" href="#pack">看模板包含什麼</a>
+        <a class="btn secondary" href="#buy">如何購買</a>
+        <a class="btn secondary" href="#service">或請人代寫一批</a>
+      </div>
+      <p class="banner">購買方式：先按「送出訂購」留一張訂購單，我們收到後會私下把銀行轉帳資訊給你。本頁不會公開任何銀行帳號，請不要匯款到沒有經過確認的帳戶。</p>
+    </div>
+
+    <section>
+      <h2>賣家常卡在這裡</h2>
+      <div class="grid two">
+        <div class="card">
+          <h3>資料其實有，頁面卻說不清楚</h3>
+          <p class="muted">標題塞滿詞，內文卻沒寫這件給誰用、尺寸怎麼量、內容物有什麼。買家只能一個一個問。</p>
+        </div>
+        <div class="card">
+          <h3>一次要上很多件，每件都從空白開始</h3>
+          <p class="muted">沒有同一套順序，就很容易漏掉規格，或在不同商品之間寫出互相矛盾的承諾。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pack">
+      <h2>模板包｜自己寫得完　NT$390</h2>
+      <p>買斷檔案，用於你自己店鋪的商品。建議每件花 20–40 分鐘，依資料是否齊全而定。</p>
+      <div class="grid two">
+        <div class="card">
+          <p class="price">NT$390 <small>一次買斷</small></p>
+          <ul class="list-plain">
+            <li>上架前檢查清單（可列印、亦可在 Excel 勾選）</li>
+            <li>標題公式與可套用句型</li>
+            <li>賣點、短描述、詳情頁結構</li>
+            <li>五張主圖的文字層腳本</li>
+            <li>FAQ 與客服回覆模板</li>
+            <li>三份虛構示範稿（收納、伴手禮、文具）</li>
+            <li>Brief 填寫表（Excel 與 CSV，可匯入 Google 試算表）</li>
+            <li>給人工核對用的提示詞包、禁止用語說明</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>用這份順序寫</h3>
+          <ol>
+            <li>先勾檢查清單，缺的標「待補」，不要猜。</li>
+            <li>把真實資料填進 Brief 表。</li>
+            <li>用公式寫 2–3 個標題，選一個最清楚的。</li>
+            <li>再寫賣點、詳情與主圖文字。</li>
+            <li>對照禁止用語看過一遍再上架。</li>
+          </ol>
+          <p class="muted">不含拍照、修圖、代登入後台或投放廣告。</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>示範長什麼樣（虛構商品）</h2>
+      <p class="muted">以下示範稿與示範商品都是虛構的，只供格式參考，不是真實客戶案例，也不是真實評價。請不要把示範內容拿去當可上架的現成文案。</p>
+      <div class="grid three">
+        <div class="card">
+          <h3>收納</h3>
+          <p>桌面收納淺盒 文具小物 寬 20cm 透明蓋可堆疊</p>
+          <p class="muted">先寫給誰用，再寫含蓋尺寸與堆疊限制。</p>
+        </div>
+        <div class="card">
+          <h3>伴手禮</h3>
+          <p>杏仁餅禮盒 12 入 蛋奶素 年節送禮 保存方式見說明</p>
+          <p class="muted">食品示範強調以包裝標示為準，不做療效宣稱。</p>
+        </div>
+        <div class="card">
+          <h3>文具</h3>
+          <p>中性筆 0.5mm 三色組 可換芯 附筆盒</p>
+          <p class="muted">內容物寫清楚哪些已附、哪些需另購。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="service">
+      <h2>也可以請人代寫</h2>
+      <p>如果你一次有很多件，或不想自己寫，可以用同一套格式請我們代寫。你不用提供商店帳密。交件為可複製的標題、關鍵字、賣點、短描述、詳情與規格欄位。每批含 1 次集中修改。</p>
+      <table>
+        <thead>
+          <tr><th>方案</th><th>售價</th><th>交期（資料齊全且確認後）</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>體驗｜3 件</td><td>NT$590</td><td>3 個工作天</td></tr>
+          <tr><td>標準｜10 件</td><td>NT$1,680</td><td>5 個工作天</td></tr>
+          <tr><td>大量｜20 件</td><td>NT$2,980</td><td>7 個工作天</td></tr>
+        </tbody>
+      </table>
+      <p class="muted">之後若要單件加購，每件 NT$220。暫不承接醫療或療效宣稱，也不保證銷售數字。若要委託代寫，請先用下方「如何購買」的訂購單來訊（選「想先問代寫」），確認件數與 Brief 後再轉帳，不必先匯款。</p>
+    </section>
+
+    <section id="buy">
+      <h2>如何購買模板包</h2>
+      <p>售價 NT$390，用銀行轉帳。流程很簡單：先送出訂購，我們私下給你轉帳資訊；確認入帳後，再把下載連結和解壓密碼寄給你。</p>
+      <div class="grid two" style="margin-top:16px">
+        <div class="card">
+          <h3>第一步：送出訂購</h3>
+          <p>按下面的按鈕，會打開一張 GitHub 訂購單（需要登入 GitHub 帳號）。填個稱呼、選「模板包 NT$390」，送出就好。</p>
+          <p style="margin-top:14px"><a class="btn" href="https://github.com/smile3156-cell/make-life-easier-pack/issues/new?template=order.yml">送出訂購</a></p>
+          <p class="muted">GitHub 的 issue 是公開的，請不要在訂購單裡寫電話、地址、信箱或任何帳號資料。</p>
+        </div>
+        <div class="card">
+          <h3>接下來的步驟</h3>
+          <ol>
+            <li>我們看到訂購單後，會私下把轉帳資訊傳給你。如果需要一個私下聯絡的管道，會在訂購單裡跟你確認，再私下提供。</li>
+            <li>請轉帳 NT$390（正好這個金額，方便核對）。</li>
+            <li>我們確認入帳後，會在 24 小時內把加密壓縮檔的下載連結和解壓密碼寄給你；遇到例假日會順延到下一個工作天。</li>
+          </ol>
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h3>退款與使用說明</h3>
+        <ul>
+          <li>這是數位檔案。下載連結一旦寄出，原則上不予退款。</li>
+          <li>若我們在確認入帳後，沒有在上述時間內寄出檔案，或寄出的內容與本頁說明明顯不符，請通知我們。我們會先補寄；若還是無法補齊，再退還已付的 NT$390。</li>
+          <li>買斷後可用於你自己店鋪的商品，請不要轉售檔案本身。</li>
+          <li>我們目前無法開立統一發票，也不提供收據。</li>
+          <li>這份模板只幫你把既有商品資料寫完整，不保證增加銷量、搜尋排名或收入。本頁也不會放沒有來源的銷售數字。</li>
+          <li>頁面上的示範稿與示範商品都是虛構的，只供格式參考，不是真實客戶案例，也不是真實評價。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>常見問題</h2>
+      <details>
+        <summary>這跟請人代寫有什麼不同？</summary>
+        <p>模板包是檔案，你自己填、自己貼到後台，售價 NT$390。代寫是把資料交給我們，由我們依同一套格式交件，另計件計價。兩者都可以買，沒有綁在一起。</p>
+      </details>
+      <details>
+        <summary>怎麼付款？沒收到檔案怎麼辦？</summary>
+        <p>先按「送出訂購」留一張訂購單，我們會私下把轉帳資訊給你，你再轉帳 NT$390。我們確認入帳後，會在 24 小時內（例假日順延）寄出下載連結和解壓密碼。若超過這個時間還沒收到，請在訂購單回覆提醒我們，我們會先補寄。</p>
+      </details>
+      <details>
+        <summary>可以退款嗎？</summary>
+        <p>下載連結寄出後，原則上不退款。若我們逾期未交、或交件內容與本頁說明明顯不符，會先補寄；仍無法補齊時，再退還已付的 NT$390。</p>
+      </details>
+      <details>
+        <summary>可以用在多少件商品上？</summary>
+        <p>買斷後可用於你自己店鋪的商品，沒有件數上限。請勿轉售檔案，或把虛構示範稿拿去當真實評價。</p>
+      </details>
+      <details>
+        <summary>會不會保證比較好賣？</summary>
+        <p>不會。文案只是商品頁的一部分，圖片、價格、物流與評價都會影響結果。本頁也不會放沒有來源的銷售數字，請不要把模板包理解成保證收入的方法。</p>
+      </details>
+      <details>
+        <summary>適合哪些商品？</summary>
+        <p>一般生活、收納、文具、配件、伴手禮等，資料可以說清楚的商品。涉及食品或化粧品時，合法標示仍要以包裝與主管規定為準，模板不能取代標示。</p>
+      </details>
+    </section>
+
+    <footer>
+      <p>上架說清楚　｜　示範稿與示範商品均為虛構</p>
+    </footer>
+  </div>
+</body>
+</html>
