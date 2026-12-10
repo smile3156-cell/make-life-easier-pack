@@ -1,0 +1,30 @@
+name: 訂購模板包
+description: 訂購「上架說清楚」模板包（NT$390），或先詢問代寫。
+title: "訂購｜上架說清楚"
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        謝謝你有興趣！這張訂購單是**公開**的，請不要在這裡寫電話、地址、電子郵件或任何帳號資料。
+        收到訂購後，我們會私下提供銀行轉帳資訊；確認入帳後，再私下寄出下載連結和解壓密碼。
+  - type: dropdown
+    id: item
+    attributes:
+      label: 想要的內容
+      options:
+        - 模板包｜自己寫得完　NT$390
+        - 想先問代寫（不必先匯款）
+    validations:
+      required: true
+  - type: input
+    id: nickname
+    attributes:
+      label: 怎麼稱呼你（暱稱即可）
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: 想說的話（選填）
+      description: 例如想用在哪類商品。請不要留下私人聯絡資料。
